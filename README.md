@@ -9,8 +9,6 @@
 
 - 📊 **Data Analytics:** Passionate about transforming raw data into meaningful insights using **SQL, Excel, Power BI, Power Query, Python, Pandas, and NumPy**.
 
-- 👨‍🏫 **Technical Trainer:** Successfully trained **1,000+ students in Python programming**, from fundamentals to advanced concepts, with a strong focus on practical exercises, hands-on projects, study materials, and interview preparation.
-
 - 💻 **Programming & Development:** Experienced in Python programming, data processing, automation, database management, API development, and building practical data-driven applications.
 
 - 🤖 **AI & Machine Learning:** Exploring AI/ML concepts, predictive analytics, data science, and GenAI-powered applications through hands-on projects.

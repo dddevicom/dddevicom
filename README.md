@@ -1,12 +1,27 @@
 # Hey Everyone! I'm [P Deviprasada Rao](https://github.com/dddevicom) <img src="https://github.com/himanshusharma89/himanshusharma89/blob/master/Hi.gif" width="25px">
 
 
-# 💫 About Me:
-- 🔭 I’m currently working in RySS as a Natural Farming Associate <br>- 🌱 I’m currently learning ... Typescript. <br>- 👯  I’ve successfully trained 1000+ students in Python programming, covering everything from basics to advanced concepts. I specialize in providing study materials, hands-on tasks, and interview preparation resources to ensure effective and practical learning..<br>- 💬 Ask me about ...Python programming: Basics to advanced concepts.
-Tips and strategies for mastering Python.
-Practical approaches to task-based learning in programming.
-How to effectively prepare for Python programming interviews.
-My experience in freelancing and training over 1000+ students..<br>- 📫 How to reach me: ... dddevicom@gmail.com
+# 💫 About Me
+
+- 🔭 **Currently Working:** Natural Farming Associate (NFA-ICT) at RySS (Rythu Sadhikara Samstha), contributing to technology-driven initiatives and data management in the natural farming ecosystem.
+
+- 🌱 **Currently Learning:** TypeScript, Advanced Python, Machine Learning, Artificial Intelligence, and modern data technologies.
+
+- 📊 **Data Analytics:** Passionate about transforming raw data into meaningful insights using **SQL, Excel, Power BI, Power Query, Python, Pandas, and NumPy**.
+
+- 👨‍🏫 **Technical Trainer:** Successfully trained **1,000+ students in Python programming**, from fundamentals to advanced concepts, with a strong focus on practical exercises, hands-on projects, study materials, and interview preparation.
+
+- 💻 **Programming & Development:** Experienced in Python programming, data processing, automation, database management, API development, and building practical data-driven applications.
+
+- 🤖 **AI & Machine Learning:** Exploring AI/ML concepts, predictive analytics, data science, and GenAI-powered applications through hands-on projects.
+
+- 💬 **Ask Me About:** Python Programming, SQL, Power BI, Excel, Data Analytics, Data Visualization, Automation, and Practical Programming Techniques.
+
+- 🎯 **My Goal:** To bridge the gap between technology and real-world problems through data-driven solutions, continuous learning, and knowledge sharing.
+
+- 📫 **Reach Me:** dddevicom@gmail.com
+
+- ⚡ **Fun Fact:** I believe in learning by building, teaching by sharing, and growing by solving real-world problems.
 
 
 
